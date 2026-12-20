@@ -1,0 +1,7 @@
+﻿image,nombre_reel,nombre_predit,erreur_absolue,statut
+apple_1.jpg,1,0,1,comptage_inexact
+apple_2.jpg,1,0,1,comptage_inexact
+apple_4.jpg,2,0,2,comptage_inexact
+orange_4.jpg,1,1,0,comptage_exact
+orange_5.jpg,2,0,2,comptage_inexact
+orange_6.jpg,1,0,1,comptage_inexact
